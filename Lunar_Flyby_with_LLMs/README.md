@@ -2,11 +2,11 @@
 
 ![The simulated Artemis II free return (red) and the same launch without the Moon (dashed)](README_img.png)
 
-This is a two-session computational module for the Kepler's-laws unit of an undergraduate classical-mechanics course. It is not a standalone project but roughly two class sessions that drop into the existing unit. Students implement orbital motion numerically and confront it with theory, anchored to a real, recent mission: the Artemis II crewed lunar flyby of April 2026, which used a free-return trajectory, the Moon's gravity, to swing the crew around the Moon and back to Earth.
+This is a two-session computational module for the Kepler's-laws unit of an undergraduate classical-mechanics course. It is not a standalone project but roughly two class sessions that drop into the existing unit. Students implement orbital motion numerically and confront it with theory, anchored to a real, recent mission: the Artemis II crewed lunar flyby of April 2026, which flew a free-return trajectory, using the Moon's gravity to swing the crew around the Moon and back to Earth.
 
 In Notebook 1, students implement the two-body problem numerically and compare it with the analytic Kepler solution. In Notebook 2, they add the Moon as a third body, show how the restricted three-body problem departs from the closed Kepler orbit, and fly the real Artemis II free return from Orion's actual post-injection state: the simulated capsule reenters within about an hour of the real splashdown.
 
-The module's data-science thread is the critical use of a large language model. Students write the physics (the equations of motion, the scaling, the conservation checks) and use a free LLM for the coding they have not yet been taught (the integrator, plotting, animation, unit conversion). Every LLM-written piece must pass given check cells, and one notebook plants an error in LLM-written code for students to find and classify. The module is model-agnostic and runs on free Google Colab.
+The module's data-science thread is the critical use of a large language model. Students write the physics (the equations of motion, the scaling, the conservation checks) and use a free LLM for the coding they have not yet been taught (the integrator, plotting, animation, unit conversion). Every function the LLM writes must pass given check cells, and one notebook plants an error in LLM-written code for students to find and classify. The module is model-agnostic and runs on free Google Colab.
 
 ### Key Words
 
@@ -22,7 +22,7 @@ Calculus, Newton's laws, and Kepler's laws (covered in lecture). Basic programmi
 
 ### Estimated Amount of Time
 
-Two sessions of 75 to 90 minutes each, worked in class with an LLM at hand. In testing, Notebook 1 took a student about 75 to 80 minutes and Notebook 2 about 105 minutes without the optional extension; in a 50-minute format, plan Notebook 2 as two sessions. The optional extension (the real Artemis II track from JPL Horizons, a rotatable 3D view, and the spacecraft's energy history) is best assigned as homework.
+Two sessions of 75 to 90 minutes each, worked in class with an LLM at hand. In testing, Notebook 1 took a student about 75 to 80 minutes. Notebook 2 took about 100 to 105 minutes without the optional extension. In a 75 to 90 minute session, plan its telemetry or animation step as homework. In a 50-minute format, plan Notebook 2 as two sessions. The optional extension (the real Artemis II track from JPL Horizons, a rotatable 3D view, and the spacecraft's energy history) is best assigned as homework.
 
 # Notebook Summary (Course Alignment Map)
 
@@ -33,7 +33,10 @@ Two sessions of 75 to 90 minutes each, worked in class with an LLM at hand. In t
 
 ## How to Run
 
-Open a notebook in Google Colab (File, then Upload notebook) and run all cells. No local setup is needed: `numpy` and `matplotlib` are preinstalled, and only the optional extension installs one package (`astroquery`, the install line is given). A local Jupyter installation works identically. Students use an LLM in a separate browser tab and paste its code into the cells marked "build with LLM"; the notebooks say what to ask for and what the check cells must show.
+Open a notebook in Google Colab with the links below, or download it and upload it to Colab (Upload notebook). Run the cells one by one. A cell that stops with an error or is marked TODO is your cue to implement it using an LLM. No local setup is needed: `numpy` and `matplotlib` are preinstalled, and only the optional extension installs one package (`astroquery`, the install line is given). A local Jupyter installation works identically. Students use an LLM in a separate browser tab and paste its code into the cells marked "build with LLM"; the notebooks say what to ask for and what the check cells must show.
+
+- Notebook 1: [Open in Colab](https://colab.research.google.com/github/GDS-Education-Community-of-Practice/DSECOP/blob/main/Lunar_Flyby_with_LLMs/01_Two_Body_Kepler_Orbit.ipynb)
+- Notebook 2: [Open in Colab](https://colab.research.google.com/github/GDS-Education-Community-of-Practice/DSECOP/blob/main/Lunar_Flyby_with_LLMs/02_Three_Body_Lunar_Flyby.ipynb)
 
 ## Assessment
 
@@ -41,7 +44,7 @@ Work and assessment happen in class. The instructor checks each specification li
 
 ## Materials
 
-The two notebooks in this folder are the student versions: they give the physics and the verification cells and leave the code to "build with LLM", followed by conceptual questions. Notebook 2 supplies the integrator built in Notebook 1, so it runs on its own. Complete reference solutions and an instructor guide (timing, answer key, common LLM and student failure modes, assessment options) are available from the author.
+The two notebooks in this folder are the student versions: they give the physics and the verification cells and leave the code to "build with LLM", followed by conceptual questions. Notebook 2 supplies the integrator built in Notebook 1, so it runs on its own. Complete reference solutions and an instructor guide (timing, answer key, common LLM and student failure modes, assessment options) are available from the author, Vladimir Strokov (West Virginia University). Contact: https://cosmovlad.github.io/, GitHub @CosmoVlad.
 
 ## Real-World Anchor: Artemis II
 
